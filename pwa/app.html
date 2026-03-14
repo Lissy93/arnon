@@ -148,7 +148,7 @@ button:focus-visible,.hbtn:focus-visible,.ibtn:focus-visible,.bend:focus-visible
 
 <script>
 var RELAY = 'wss://relay.arnon.app/ws';
-var BASE = 'https://arnon.app/pwa/app.html';
+var BASE = location.origin + '/pwa/app.html';
 var ws, room, myKeys, derivedKey, peerPub, connected = false;
 var ttlTotal = 0, ttlRemaining = 0, timerInterval = null;
 var pendingTtl = 0, roomCreatedAt = 0;
